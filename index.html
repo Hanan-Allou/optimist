@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Optimist - Cabinet d’Optique</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Optimist</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Accueil</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#brands">Marques</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="hero" class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Votre vision, notre mission</h1>
+      <p>Cabinet d’optique moderne et professionnel à votre service</p>
+      <a href="#contact" class="btn">Prendre rendez-vous</a>
+    </div>
+  </header>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <h2>Nos Services</h2>
+    <div class="cards" id="services-container"></div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section alt-bg">
+    <div class="about-container">
+      <img src="images/opticien.jpg" alt="Opticien" class="about-img">
+      <div class="about-text">
+        <h2>À propos de nous</h2>
+        <p>
+          Chez <strong>Optimist</strong>, nous croyons que la vue est précieuse.  
+          Forts de plus de 15 ans d’expérience, nous accompagnons chaque patient dans le choix de solutions visuelles personnalisées.  
+          Innovation, qualité et satisfaction sont nos maîtres-mots.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marques -->
+  <section id="brands" class="section">
+    <h2>Nos Marques</h2>
+    <div class="brands-carousel" id="brands-container"></div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section alt-bg">
+    <h2>Contactez-nous</h2>
+    <div class="contact-container">
+      <form id="contact-form">
+        <input type="text" id="name" placeholder="Nom" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="tel" id="phone" placeholder="Téléphone" required>
+        <textarea id="message" placeholder="Votre message" required></textarea>
+        <button type="submit" class="btn">Envoyer</button>
+      </form>
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18..." width="100%" height="300" style="border:0;" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Optimist - Cabinet d’Optique | Casablanca</p>
+    <p>📍 123 Rue de la Vision | 🕒 Lundi - Samedi : 9h00 - 19h00</p>
+    <div class="socials">
+      <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
